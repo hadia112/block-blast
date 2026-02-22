@@ -1,0 +1,17 @@
+{
+  "name": "block-blast-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Block Blast puzzle game",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["block-blast", "game", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
